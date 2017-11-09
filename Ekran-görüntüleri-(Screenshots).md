@@ -1,6 +1,6 @@
-![1](https://raw.githubusercontent.com/mdicle/YaziDenetim/master/Screenshots/ss01.png)
+![1](https://raw.githubusercontent.com/mdicle/YaziDenetim/master/Screenshots/ss01.png =100%)
 ![2](https://raw.githubusercontent.com/mdicle/YaziDenetim/master/Screenshots/ss02.png)
-![](https://raw.githubusercontent.com/mdicle/YaziDenetim/master/Screenshots/ss03.png)
+![3](https://raw.githubusercontent.com/mdicle/YaziDenetim/master/Screenshots/ss03.png =100%)
 ![4](https://raw.githubusercontent.com/mdicle/YaziDenetim/master/Screenshots/ss04.png)
 ![5](https://raw.githubusercontent.com/mdicle/YaziDenetim/master/Screenshots/ss05.png)
 ![6](https://raw.githubusercontent.com/mdicle/YaziDenetim/master/Screenshots/ss06.png)
